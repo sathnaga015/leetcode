@@ -25,4 +25,4 @@ jobs:
           pip install pytest
       - name: Run tests
         run: |
-          python twosum.py
+          pytest -q
