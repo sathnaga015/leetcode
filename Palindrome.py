@@ -1,4 +1,4 @@
-def isPalindrome(self, x: int) -> bool:
+def isPalindrome(x: int) -> bool:
     # Negative numbers are not palindromes. Numbers ending with 0 are not palindromes unless the number is 0.
     if x < 0 or (x % 10 == 0 and x != 0):
         return False
@@ -11,3 +11,5 @@ def isPalindrome(self, x: int) -> bool:
 
     # For even digit counts, x == reverted. For odd counts, discard the middle digit: x == reverted // 10
     return x == reverted or x == reverted // 10
+
+

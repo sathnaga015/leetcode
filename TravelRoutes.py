@@ -1,3 +1,5 @@
+from typing import List
+
 def reconstruct_route(routes_dict):
     # 1. Identify the starting city
     # Create sets of all starting cities (keys) and destination cities (values)
@@ -23,16 +25,6 @@ def reconstruct_route(routes_dict):
     
     return route
 
-# Example usage:
-travel_routes = {
-    "London": "New York",
-    "New York": "Lima",
-    "Lima": "Sao Paulo"
-}
-
-full_route = reconstruct_route(travel_routes)
-print(full_route)
-
 
 def destCity(self, paths: List[List[str]]) -> str:
     # Create a set of all starting cities
@@ -42,3 +34,5 @@ def destCity(self, paths: List[List[str]]) -> str:
     for path in paths:
         if path[1] not in start_cities:
             return path[1]
+
+
